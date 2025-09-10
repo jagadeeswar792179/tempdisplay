@@ -1,38 +1,33 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* src/App.css */
+.coming-soon {
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+  height: 100vh;
+  background-color: #fbfbfb;
+
+  text-align: center;
+  padding: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.logo {
+  width: clamp(150px, 40%, 250px); /* auto-resizes for mobile/desktop */
+  margin-bottom: 20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.coming-soon h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  margin: 0;
+  color: #222;
+}
+
+.coming-soon p {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  color: #555;
+  margin-top: 15px;
+  max-width: 600px;
+}
+body {
+  background-color: #ffffff;
 }
